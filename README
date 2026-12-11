@@ -1,0 +1,16 @@
+# Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study
+
+## Overview
+
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `45`-participant (`90` SNIRF runs, `51.2540` hours) combined tDCS-fNIRS dataset from `https://osf.io/n5jx3/` (`CC-BY-4.0`), accompanying *Cortex* (`https://doi.org/10.1016/j.cortex.2025.01.009`).
+
+
+## Citation
+
+- **Upstream source (`SourceDatasets`):** https://osf.io/n5jx3/
+- **Associated publication:** `https://doi.org/10.1016/j.cortex.2025.01.009`
+
+## Licence and ethics status (2026-12-06)
+
+- **Licence recorded for this deposit:** `CC-BY-4.0` (Distributed under CC-BY-4.0 matching OSF repository osf.io/n5jx3. See `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"Local Ethical committee, University of Tübingen (ID of approval: 577/2018BO2)"`.

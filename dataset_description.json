@@ -1,0 +1,33 @@
+{
+  "Name": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maryam Farshad",
+    "Philipp A. Schroeder"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/n5jx3/",
+    "https://doi.org/10.1016/j.cortex.2025.01.009"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ca02b73ce3",
+      "CodeURL": "https://github.com/nemarDatasets/nm000770/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/n5jx3/",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite \"Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study\" (https://osf.io/n5jx3/) and the associated study (https://doi.org/10.1016/j.cortex.2025.01.009).",
+  "EthicsApprovals": [
+    "Local Ethical committee, University of Tübingen (ID of approval: 577/2018BO2)"
+  ],
+  "Version": "1.0.0"
+}
