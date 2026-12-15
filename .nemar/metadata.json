@@ -1,49 +1,17 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
+  "description": "A combined tDCS-fNIRS dataset investigating the effects of prefrontal neuromodulation on the SNARC (Spatial-Numerical Association of Response Codes) effect. It includes 45 participants and 90 SNIRF runs (about 51 hours of recordings), converted to BIDS-NIRS from the original OSF deposit. The data accompany a Cortex publication on cross-cortical effects of prefrontal stimulation in posterior parietal cortex.",
+  "methods_description": "Functional near-infrared spectroscopy (fNIRS) was recorded in combination with transcranial direct current stimulation (tDCS). The data are stored in SNIRF 1.1 format and organized according to BIDS-NIRS.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maryam Farshad": {},
     "Philipp A. Schroeder": {
       "orcid": "0000-0002-9941-6086"
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1016/j.cortex.2025.01.009",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001494",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001494",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "704 MB (91 files)"
-  ],
-  "formats": [
-    ".html",
-    ".json",
-    ".md",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "A combined tDCS-fNIRS dataset examining the effects of prefrontal neuromodulation on the SNARC (Spatial-Numerical Association of Response Codes) effect. It includes 45 participants and 90 SNIRF runs (about 51 hours of recording), converted to BIDS-NIRS from the original OSF release. The dataset accompanies a publication in Cortex on cross-cortical effects of prefrontal stimulation in posterior parietal cortex.",
-  "methods_description": "Functional near-infrared spectroscopy (fNIRS) was recorded in combination with transcranial direct current stimulation (tDCS). Data are stored in SNIRF 1.1 format and organized according to BIDS 1.10.0 (BIDS-NIRS).",
   "keywords": [
     {
       "term": "fNIRS"
@@ -62,12 +30,39 @@
     },
     {
       "term": "posterior parietal cortex"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.cortex.2025.01.009",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     },
     {
-      "term": "Transcranial Direct Current Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+      "identifier": "https://github.com/nemarDatasets/nm001494",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001494",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "704 MB (91 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
   ],
   "source_hash": "bdc0a41c8e4641a6e3ef2069b998b91aac2c88f297d6e1de2a1ff9c2946b7997"
 }
