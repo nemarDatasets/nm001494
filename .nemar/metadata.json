@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "description": "A combined tDCS-fNIRS dataset investigating the effects of prefrontal neuromodulation on the SNARC (Spatial-Numerical Association of Response Codes) effect. It includes 45 participants and 90 SNIRF runs (about 51 hours of recordings), converted to BIDS-NIRS from the original OSF deposit. The data accompany a Cortex publication on cross-cortical effects of prefrontal stimulation in posterior parietal cortex.",
-  "methods_description": "Functional near-infrared spectroscopy (fNIRS) was recorded in combination with transcranial direct current stimulation (tDCS). The data are stored in SNIRF 1.1 format and organized according to BIDS-NIRS.",
+  "description": "A combined transcranial direct current stimulation (tDCS) and functional near-infrared spectroscopy (fNIRS) crossover dataset from 45 participants. Each participant completed two sessions, one with cathodal and one with sham stimulation, while performing a magnitude-classification task. The task probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The data are provided in BIDS-NIRS format with SNIRF recordings.",
+  "methods_description": "Participants completed two crossover fNIRS sessions with cathodal or sham tDCS. They judged digits 1-4 and 6-9 relative to 5 in a PsychoPy magnitude-classification task. Serial triggers marked congruent/incongruent and close/far trials, errors, and rest. The recordings were converted to BIDS-NIRS from SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,20 @@
       "term": "SNARC effect"
     },
     {
+      "term": "numerical distance effect"
+    },
+    {
       "term": "numerical cognition"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "posterior parietal cortex"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -62,7 +69,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "bdc0a41c8e4641a6e3ef2069b998b91aac2c88f297d6e1de2a1ff9c2946b7997"
+  "source_hash": "9d32477f022ca1f5c707d86f85e6859c7fa456993791b4d2ba8e827a4ae410a1"
 }
