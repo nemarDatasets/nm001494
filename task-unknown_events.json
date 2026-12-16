@@ -1,30 +1,30 @@
 {
   "onset": {
-    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0]).",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration of the event; n/a when the upstream SNIRF file marks onsets only.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Condition label merged from the two upstream OSF n5jx3 SNIRF archives ('SNARC, nirs, snirf.zip' and 'NDE, nirs, snirf.zip'), which encode the same magnitude-classification task (OSF '06 Task/MJ_Task_fNIRS.psyexp', https://osf.io/9h3n8/) under SNARC and NDE stimulus groupings. Because the upstream SNIRF stim groups store numeric indices (1-6) without text names, mappings below cite the PsychoPy task script and co-occurrence structure while explicitly retaining uncertainty where original files do not establish a 1-to-1 label.",
     "Levels": {
-      "nde_condition_1": "meaning not stated in the source",
-      "nde_condition_2": "meaning not stated in the source",
-      "nde_condition_3": "meaning not stated in the source",
-      "nde_condition_4": "meaning not stated in the source",
-      "nde_condition_5": "meaning not stated in the source",
-      "nde_condition_6": "meaning not stated in the source",
-      "snarc_condition_1": "meaning not stated in the source",
-      "snarc_condition_2": "meaning not stated in the source",
-      "snarc_condition_3": "meaning not stated in the source",
-      "snarc_condition_4": "meaning not stated in the source",
-      "snarc_condition_5": "meaning not stated in the source",
-      "snarc_condition_6": "meaning not stated in the source"
+      "snarc_condition_1": "SNARC-congruent magnitude-classification trials (digits 1-4 left key, 6-9 right key; merges PsychoPy triggers 'A' [far: 1,2,8,9] and 'B' [close: 3,4,6,7], verified against participant-parity counterbalancing in '06 Task/MJ_Task_fNIRS.psyexp' where even-numbered participants perform congruent trials first).",
+      "snarc_condition_2": "SNARC-incongruent magnitude-classification trials (digits 1-4 right key, 6-9 left key; merges PsychoPy triggers 'C' [far: 1,2,8,9] and 'D' [close: 3,4,6,7], verified against participant-parity counterbalancing in '06 Task/MJ_Task_fNIRS.psyexp' where odd-numbered participants perform incongruent trials first).",
+      "snarc_condition_3": "Single early-run marker occurring ~10 s after recording start (co-occurs 1-to-1 with nde_condition_1, ~270 s before main task trials); exact semantic meaning is not established in the upstream SNIRF files or '06 Task/MJ_Task_fNIRS.psyexp'.",
+      "snarc_condition_4": "Single early-run marker occurring ~10 s after recording start (co-occurs 1-to-1 with nde_condition_2, ~270 s before main task trials); exact semantic meaning is not established in the upstream SNIRF files or '06 Task/MJ_Task_fNIRS.psyexp'.",
+      "snarc_condition_5": "Co-occurs 1-to-1 with nde_condition_5 (~8-9 events/run); corresponds to PsychoPy error-trial trigger 'E' (trigger_error/trigger_end in '06 Task/MJ_Task_fNIRS.psyexp'), though the upstream SNIRF file stores only numeric index 5 without a text label.",
+      "snarc_condition_6": "Co-occurs 1-to-1 with nde_condition_6 (once per run near recording start); corresponds to PsychoPy rest trigger 'F' (rest routine in '06 Task/MJ_Task_fNIRS.psyexp'), though the upstream SNIRF file stores only numeric index 6 without a text label.",
+      "nde_condition_1": "Single early-run marker occurring ~10 s after recording start (co-occurs 1-to-1 with snarc_condition_3, ~270 s before main task trials); exact semantic meaning is not established in the upstream SNIRF files or '06 Task/MJ_Task_fNIRS.psyexp'.",
+      "nde_condition_2": "Single early-run marker occurring ~10 s after recording start (co-occurs 1-to-1 with snarc_condition_4, ~270 s before main task trials); exact semantic meaning is not established in the upstream SNIRF files or '06 Task/MJ_Task_fNIRS.psyexp'.",
+      "nde_condition_3": "One of the two numerical-distance-effect (NDE) magnitude-classification conditions (digits close to 5: 3,4,6,7 vs far from 5: 1,2,8,9), crossing orthogonally with snarc_condition_1 and snarc_condition_2 (merges PsychoPy triggers {A,C} or {B,D}). Uncertainty retained: the upstream SNIRF files store numeric indices without text names, so whether nde_condition_3 is close or far is not established by the original files alone.",
+      "nde_condition_4": "The complementary NDE magnitude-classification condition (far vs close relative to nde_condition_3), crossing orthogonally with snarc_condition_1 and snarc_condition_2. Uncertainty retained: whether nde_condition_4 is far or close is not established by the original files alone.",
+      "nde_condition_5": "Co-occurs 1-to-1 with snarc_condition_5 (~8-9 events/run); corresponds to PsychoPy error-trial trigger 'E' (trigger_error/trigger_end in '06 Task/MJ_Task_fNIRS.psyexp'), though the upstream SNIRF file stores only numeric index 5 without a text label.",
+      "nde_condition_6": "Co-occurs 1-to-1 with snarc_condition_6 (once per run near recording start); corresponds to PsychoPy rest trigger 'F' (rest routine in '06 Task/MJ_Task_fNIRS.psyexp'), though the upstream SNIRF file stores only numeric index 6 without a text label."
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Stimulus amplitude / marker value as stored in the upstream SNIRF file."
   }
 }

@@ -1,0 +1,12 @@
+{
+  "session_id": {
+    "Description": "Crossover session identifier mapped from Session1 (ses-1) and Session2 (ses-2) in OSF n5jx3 file '04 Stimulation Conditions/UNBLIND.csv' (https://osf.io/ucw3f/)."
+  },
+  "tdcs_condition": {
+    "Description": "Transcranial direct current stimulation (tDCS) condition administered during the session, as recorded in OSF n5jx3 '04 Stimulation Conditions/UNBLIND.csv' (https://osf.io/ucw3f/).",
+    "Levels": {
+      "Cathodal": "Active cathodal tDCS over the target site per Farshad & Schroeder (2025, Cortex, https://doi.org/10.1016/j.cortex.2025.01.009).",
+      "Sham": "Sham tDCS control session."
+    }
+  }
+}
