@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "description": "A combined transcranial direct current stimulation (tDCS) and functional near-infrared spectroscopy (fNIRS) crossover dataset from 45 participants. Each participant completed two sessions, one with cathodal and one with sham stimulation, while performing a magnitude-classification task. The task probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The data are provided in BIDS-NIRS format with SNIRF recordings.",
-  "methods_description": "Participants completed two crossover fNIRS sessions with cathodal or sham tDCS. They judged digits 1-4 and 6-9 relative to 5 in a PsychoPy magnitude-classification task. Serial triggers marked congruent/incongruent and close/far trials, errors, and rest. The recordings were converted to BIDS-NIRS from SNIRF files.",
+  "description": "A BIDS-NIRS conversion of a combined tDCS-fNIRS crossover dataset in which 45 participants completed two sessions of cathodal or sham transcranial direct current stimulation while performing a magnitude-classification task. The task probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The release contains 90 continuous SNIRF recordings with event tables and session-level stimulation condition labels.",
+  "methods_description": "Continuous fNIRS (48 channels, 10 Hz) was recorded in two crossover sessions per participant under cathodal or sham tDCS. Participants performed a PsychoPy magnitude-classification task, judging digits 1-4 and 6-9 relative to 5, with counterbalanced SNARC-congruent and incongruent blocks. Serial triggers marked congruent/incongruent and near/far trials, errors, and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "SNARC effect"
     },
     {
-      "term": "numerical distance effect"
+      "term": "numerical cognition"
     },
     {
-      "term": "numerical cognition"
+      "term": "Numerical distance effect"
     },
     {
       "term": "Transcranial Direct Current Stimulation",
@@ -43,7 +43,7 @@
     {
       "identifier": "10.1016/j.cortex.2025.01.009",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001494",
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9d32477f022ca1f5c707d86f85e6859c7fa456993791b4d2ba8e827a4ae410a1"
+  "source_hash": "3a1308d8345e819a607cc4c3f607305f4c3fea852cda5e7e7f0f0583cfdeeff5"
 }
