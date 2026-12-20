@@ -1,2 +1,6 @@
+1.0.1	2026-12-20
+  - Removed private repository CodeURL (pointing to nm000770) and invalid Version from GeneratedBy in dataset_description.json.
+  - Replaced abridged LICENSE with official CC-BY-4.0 text, renamed README to README.md with a File layout section, and bumped Version to 1.0.1.
+
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

@@ -30,3 +30,14 @@ The upstream OSF directory `nirs & snirf files/` provides two SNIRF archives (`S
 
 - **Licence recorded for this deposit:** `CC-BY-4.0` (Distributed under CC-BY-4.0 matching OSF repository osf.io/n5jx3. See `LICENSE`).
 - **Ethics approvals recorded in `dataset_description.json`:** `"Local Ethical committee, University of Tübingen (ID of approval: 577/2018BO2)"`.
+
+## File layout
+
+- `dataset_description.json`: BIDS dataset metadata, source citation, license, and ethics approval.
+- `README.md`: dataset overview, session unblinding, task/event mapping, citation, ethics, and file layout.
+- `CHANGES`: release version history.
+- `LICENSE`: official CC-BY-4.0 license text.
+- `participants.tsv` / `participants.json`: participant list (45 participants).
+- `sessions.json` and `task-unknown_events.json`: session stimulation condition and event marker definitions.
+- `sub-*/ses-{1,2}/nirs/`: 90 continuous fNIRS SNIRF recordings (48 NIRS channels, 10 Hz) with BIDS sidecars, channel tables, and event tables.
+- `derivatives/neuralreport/`: automated NeuralReport quality-control summary.

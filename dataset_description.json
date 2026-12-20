@@ -13,10 +13,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/nemarDatasets/nm000770/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "fnirs_bids converter",
+      "Description": "Conversion of the public OSF release (https://osf.io/n5jx3/) to BIDS-NIRS."
     }
   ],
   "SourceDatasets": [
@@ -27,7 +25,7 @@
   ],
   "HowToAcknowledge": "Please cite \"Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study\" (https://osf.io/n5jx3/) and the associated study (https://doi.org/10.1016/j.cortex.2025.01.009).",
   "EthicsApprovals": [
-    "Local Ethical committee, University of T\u00fcbingen (ID of approval: 577/2018BO2)"
+    "Local Ethical committee, University of Tübingen (ID of approval: 577/2018BO2)"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
