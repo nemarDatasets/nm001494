@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "description": "A BIDS-NIRS conversion of a combined tDCS-fNIRS crossover study of the SNARC (Spatial-Numerical Association of Response Codes) effect and the Numerical Distance Effect. Forty-five participants completed two sessions, cathodal and sham stimulation, while performing a magnitude-classification task, yielding 90 continuous SNIRF recordings (48 channels, 10 Hz). Event markers, session-level stimulation conditions and the uncertainties in marker interpretation are documented.",
-  "methods_description": "Each participant completed two crossover fNIRS sessions with cathodal or sham tDCS. They performed a magnitude-classification task (digits 1-4 and 6-9 judged relative to 5), implemented in PsychoPy, with serial triggers marking congruent/incongruent and close/far trials, errors and rest. Continuous-wave amplitude data were recorded with 48 channels at 10 Hz.",
+  "description": "A BIDS-NIRS conversion of a combined tDCS-fNIRS crossover study with 45 participants, each completing two sessions (cathodal or sham stimulation). Continuous fNIRS (48 continuous-wave amplitude channels at 10 Hz) was recorded during a magnitude-classification task that probes the SNARC effect and the Numerical Distance Effect. The dataset includes event markers, session-level stimulation conditions, and quality-control derivatives.",
+  "methods_description": "Participants completed two crossover sessions with cathodal or sham tDCS while fNIRS was recorded at 10 Hz from 48 channels. The task was a magnitude classification of digits 1-4 and 6-9 relative to 5, implemented in PsychoPy, with serial triggers marking congruent/incongruent and close/far trials, errors, and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "numerical cognition"
     },
     {
-      "term": "parietal cortex"
+      "term": "prefrontal cortex"
     },
     {
       "term": "Transcranial Direct Current Stimulation",
@@ -70,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8f0dd2d1750604b8323164bd0952d072417166978218d2e26e7b583a028d847b"
+  "source_hash": "affcec592c35117d8cda089a9ecf3d472470081234dbb943a8d0a21107f5c243"
 }
