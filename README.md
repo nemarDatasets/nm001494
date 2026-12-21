@@ -6,11 +6,11 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `45`-
 
 ## Sessions and Stimulation Conditions
 
-Each participant completed two crossover fNIRS sessions (`ses-1`, `ses-2`), corresponding to `Session1` and `Session2` in the upstream OSF unblinding table `04 Stimulation Conditions/UNBLIND.csv` (`https://osf.io/ucw3f/`). The session-level stimulation condition (`tdcs_condition`: `Cathodal` or `Sham`) is recorded for every participant in `sub-XX/sub-XX_sessions.tsv` and documented in `sessions.json`.
+Each participant completed two crossover fNIRS sessions (`ses-1`, `ses-2`), corresponding to `Session1` and `Session2` in the upstream OSF unblinding table `04 Stimulation Conditions/UNBLIND.csv` (in OSF `n5jx3`). The session-level stimulation condition (`tdcs_condition`: `Cathodal` or `Sham`) is recorded for every participant in `sub-XX/sub-XX_sessions.tsv` and documented in `sessions.json`.
 
 ## Task and Event Label Interpretation
 
-The BIDS `task-unknown` entity is retained from the initial conversion for filename stability; the recorded paradigm is the magnitude-classification task (digits 1–4 and 6–9 judged relative to 5) implemented in OSF `06 Task/MJ_Task_fNIRS.psyexp` (`https://osf.io/9h3n8/`), which evaluates both the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect (NDE).
+The BIDS `task-unknown` entity is retained from the initial conversion for filename stability; the recorded paradigm is the magnitude-classification task (digits 1–4 and 6–9 judged relative to 5) implemented in OSF `06 Task/MJ_Task_fNIRS.psyexp` (in OSF `n5jx3`), which evaluates both the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect (NDE).
 
 The upstream OSF directory `nirs & snirf files/` provides two SNIRF archives (`SNARC, nirs, snirf.zip` and `NDE, nirs, snirf.zip`) that group the same underlying PsychoPy serial triggers (`A`: congruent-far, `B`: congruent-close, `C`: incongruent-far, `D`: incongruent-close, `E`: error, `F`: rest) into numeric stim indices (`1`–`6`) without text labels. Full level definitions and explicitly retained uncertainties are documented in `task-unknown_events.json`:
 

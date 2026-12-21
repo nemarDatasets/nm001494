@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+  - Replaced OSF individual-file GUID URLs in README.md, sessions.json, and task-unknown_events.json with references to the parent OSF project https://osf.io/n5jx3/, and bumped Version to 1.0.2.
+
 1.0.1	2026-12-20
   - Removed private repository CodeURL (pointing to nm000770) and invalid Version from GeneratedBy in dataset_description.json.
   - Replaced abridged LICENSE with official CC-BY-4.0 text, renamed README to README.md with a File layout section, and bumped Version to 1.0.1.
