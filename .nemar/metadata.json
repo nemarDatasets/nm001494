@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "description": "A BIDS-NIRS conversion of a combined tDCS-fNIRS crossover dataset in which 45 participants completed two sessions of cathodal or sham transcranial direct current stimulation while performing a magnitude-classification task. The task probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The release contains 90 continuous SNIRF recordings with event tables and session-level stimulation condition labels.",
-  "methods_description": "Continuous fNIRS (48 channels, 10 Hz) was recorded in two crossover sessions per participant under cathodal or sham tDCS. Participants performed a PsychoPy magnitude-classification task, judging digits 1-4 and 6-9 relative to 5, with counterbalanced SNARC-congruent and incongruent blocks. Serial triggers marked congruent/incongruent and near/far trials, errors, and rest.",
+  "description": "A combined transcranial direct current stimulation (tDCS) and functional near-infrared spectroscopy (fNIRS) crossover dataset from 45 participants, each completing two sessions with cathodal or sham stimulation. Participants performed a magnitude-classification task (digits judged relative to 5) that probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The data are provided in BIDS-NIRS format as 90 SNIRF recordings with event markers, converted from the public OSF release.",
+  "methods_description": "Continuous fNIRS recordings (48 channels, 10 Hz, SNIRF) were acquired in two crossover sessions per participant under cathodal or sham tDCS. Participants performed a PsychoPy-implemented magnitude-classification task with digits 1-4 and 6-9 judged relative to 5, with serial triggers marking congruent/incongruent and close/far trials, errors, and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "SNARC effect"
     },
     {
-      "term": "numerical cognition"
+      "term": "numerical distance effect"
     },
     {
-      "term": "Numerical distance effect"
+      "term": "numerical cognition"
     },
     {
       "term": "Transcranial Direct Current Stimulation",
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3a1308d8345e819a607cc4c3f607305f4c3fea852cda5e7e7f0f0583cfdeeff5"
+  "source_hash": "2a52022ce2532db8c18733a1d4d490f8b40c2929ddae3776df2cbd39ad096f78"
 }
