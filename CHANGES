@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Stated exact per-run channel count (48 NIRSCWAMPLITUDE channels) and sampling rate (10.0 Hz) in README.md Overview and bumped Version to 1.0.4.
+
 1.0.3	2026-12-21
   - Scrubbed internal repository reference from CHANGES history and bumped Version to 1.0.3.
 

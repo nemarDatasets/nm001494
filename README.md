@@ -2,7 +2,7 @@
 
 ## Overview
 
-BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `45`-participant (`90` SNIRF runs, `51.2540` hours) combined tDCS-fNIRS crossover dataset from `https://osf.io/n5jx3/` (`CC-BY-4.0`), accompanying *Cortex* (`https://doi.org/10.1016/j.cortex.2025.01.009`).
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `45`-participant (`90` SNIRF runs, `48` `NIRSCWAMPLITUDE` channels per run at `10.0 Hz`, `51.2540` hours) combined tDCS-fNIRS crossover dataset from `https://osf.io/n5jx3/` (`CC-BY-4.0`), accompanying *Cortex* (`https://doi.org/10.1016/j.cortex.2025.01.009`).
 
 ## Sessions and Stimulation Conditions
 
