@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study",
-  "description": "A combined transcranial direct current stimulation (tDCS) and functional near-infrared spectroscopy (fNIRS) crossover dataset from 45 participants, each completing two sessions with cathodal or sham stimulation. Participants performed a magnitude-classification task (digits judged relative to 5) that probes the Spatial-Numerical Association of Response Codes (SNARC) effect and the Numerical Distance Effect. The data are provided in BIDS-NIRS format as 90 SNIRF recordings with event markers, converted from the public OSF release.",
-  "methods_description": "Continuous fNIRS recordings (48 channels, 10 Hz, SNIRF) were acquired in two crossover sessions per participant under cathodal or sham tDCS. Participants performed a PsychoPy-implemented magnitude-classification task with digits 1-4 and 6-9 judged relative to 5, with serial triggers marking congruent/incongruent and close/far trials, errors, and rest.",
+  "description": "A BIDS-NIRS conversion of a combined tDCS-fNIRS crossover dataset examining the SNARC (Spatial-Numerical Association of Response Codes) effect and the Numerical Distance Effect. Forty-five participants completed two sessions (cathodal or sham tDCS) while performing a magnitude-classification task, with continuous fNIRS recorded at 10 Hz across 48 channels. The dataset comprises 90 SNIRF recordings with event tables and session-level stimulation condition labels.",
+  "methods_description": "Participants completed two crossover sessions of cathodal or sham tDCS while performing a magnitude-classification task (digits 1-4 and 6-9 judged relative to 5), implemented in PsychoPy. Continuous fNIRS was recorded with 48 channels at 10 Hz and stored in SNIRF format. Congruent and incongruent SNARC conditions were counterbalanced by participant parity.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2a52022ce2532db8c18733a1d4d490f8b40c2929ddae3776df2cbd39ad096f78"
+  "source_hash": "b2962544efeac8b1d6f28bc0b5b1721ee91d213eec7372fcf2892286e54f9c4c"
 }
