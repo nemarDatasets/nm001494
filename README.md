@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001494-blue)](https://doi.org/10.82901/nemar.nm001494)
+
 # Lights and jolts on the SNARC effect: A combined tDCS-fNIRS study
 
 ## Overview
